@@ -69,7 +69,7 @@
 ![17_pu18](https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-18/pu18_19.png)
 
 ### please check this page for recommended adaption of PCB or SD card adapter to not harm your xStation!
-* https://github.com/seewood/xStation-Installation-Guide/wiki/recommended-adaptation-of-PCB-and-SD-card-adapter
+* https://github.com/x-station/xstation-releases/wiki/recommended-adaptation-of-PCB-and-SD-card-adapter
 
 ### important installation information for 3D printed SD card mount
-* https://github.com/seewood/xStation-Installation-Guide/wiki/Important-installation-information-for-3D-printed-SD-card-mount
+* https://github.com/x-station/xstation-releases/wiki/important-installation-information-for-3D-printed-SD-card-mount
