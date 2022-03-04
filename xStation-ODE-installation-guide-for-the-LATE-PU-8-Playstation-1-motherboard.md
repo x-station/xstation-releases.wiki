@@ -5,7 +5,7 @@
 * All SCPH-5000
 
 If you are not sure if you have a EARLY or LATE-PU-8, please check this side:
-https://github.com/seewood/xStation-Installation-Guide/wiki/detailed-differences-between-EARLY-PU-8-and-LATE-PU-8-Mainbaords
+https://github.com/x-station/xstation-releases/wiki/detailed-differences-between-EARLY-PU-8-and-LATE-PU-8-Mainbaords
 
 ### You have to disassemble the Playstation 1 completely to get to the mainboard. PLEASE REMOVE ALL CABLES FROM THE POWER SUPPLY. MAKE SURE THAT THE POWER CORD IS DISCONNECTED!
 ## 1. Search for IC309 - IC309 is labeled CXD2510Q. You will find it in the upper left corner. See picture below
@@ -85,7 +85,7 @@ https://github.com/seewood/xStation-Installation-Guide/wiki/detailed-differences
 ![17](https://github.com/x-station/xstation-releases/blob/main/install_pics/LATE_PU-8/lpu8_17.png)
 
 ### please check this page for recommended adaption of PCB or SD card adapter to not harm your xStation!
-* https://github.com/seewood/xStation-Installation-Guide/wiki/recommended-adaptation-of-PCB-and-SD-card-adapter
+* https://github.com/x-station/xstation-releases/wiki/recommended-adaptation-of-PCB-and-SD-card-adapter
 
 ### important installation information for 3D printed SD card mount
-* https://github.com/seewood/xStation-Installation-Guide/wiki/Important-installation-information-for-3D-printed-SD-card-mount
+* https://github.com/x-station/xstation-releases/wiki/important-installation-information-for-3D-printed-SD-card-mount
