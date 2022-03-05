@@ -16,7 +16,7 @@
 ![3](https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-18/pu18_03.png)
 
 ## 4. Please make sure that you have lifted the pins completely. They should have no contact with the motherboard
-![4_pu18](https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-18/pu18_01.png)
+![4_pu18](https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-18/pu18_04.png)
 
 ## 5. We are now finished with the top of the mainboard; turn it bottom side up. Now you have to solder the Quick Solder Board (QSB). Focus on the area marked below.
 ![5](https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-18/pu18_05.png)
