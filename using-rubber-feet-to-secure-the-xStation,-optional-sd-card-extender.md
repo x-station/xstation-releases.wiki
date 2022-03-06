@@ -1,4 +1,4 @@
-## **recommended adaptation of PCB and SD card adapter**
+## **using rubber feet to secure the xStation, optional sd card extender**
 
 ### 1. You can use the rubber spacer to clamp the xStation in place. 
 ![rubber_drive](https://github.com/x-station/xstation-releases/blob/main/install_pics/pcb_adaption/adapt_01.png)
