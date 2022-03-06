@@ -84,8 +84,8 @@ https://github.com/x-station/xstation-releases/wiki/detailed-differences-between
 
 ![17](https://github.com/x-station/xstation-releases/blob/main/install_pics/LATE_PU-8/lpu8_17.png)
 
-### please check this page for recommended adaption of PCB or SD card adapter to not harm your xStation!
-* https://github.com/x-station/xstation-releases/wiki/recommended-adaptation-of-PCB-and-SD-card-adapter
+### You may want to secure the xStation using the old rubber feet, or install a 3D printed SD card mount
+* https://github.com/x-station/xstation-releases/wiki/using-rubber-feet-to-secure-the-xStation,-optional-sd-card-extender
 
-### important installation information for 3D printed SD card mount
+### If you want to use an SD card extender, please check this important information
 * https://github.com/x-station/xstation-releases/wiki/important-installation-information-for-3D-printed-SD-card-mount
