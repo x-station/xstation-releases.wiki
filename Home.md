@@ -14,5 +14,5 @@ https://github.com/x-station/xstation-releases/wiki/detailed-differences-between
 ## important installation information for 3D printed SD card mount
 https://github.com/x-station/xstation-releases/wiki/important-installation-information-for-3D-printed-SD-card-mount
 
-## recommended adaptation of PCB and SD card adapter:
-https://github.com/x-station/xstation-releases/wiki/recommended-adaptation-of-PCB-and-SD-card-adapter
+## using rubber feet to secure the xStation, optional sd card extender
+https://github.com/x-station/xstation-releases/wiki/using-rubber-feet-to-secure-the-xStation,-optional-sd-card-extender
