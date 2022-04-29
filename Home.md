@@ -9,7 +9,7 @@ https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-gu
 https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-LATE-PU-8-Playstation-1-motherboard
 
 ## detailed differences between EARLY and LATE PU-8 Mainboards:
-https://github.com/x-station/xstation-releases/wiki/detailed-differences-between-EARLY-PU-8-and-LATE-PU-8-Mainbaords
+https://github.com/x-station/xstation-releases/wiki/detailed-differences-between-EARLY-PU-8-and-LATE-PU-8-Mainboards
 
 ## important installation information for 3D printed SD card mount
 https://github.com/x-station/xstation-releases/wiki/important-installation-information-for-3D-printed-SD-card-mount
