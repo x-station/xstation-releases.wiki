@@ -2,7 +2,7 @@
 **Literally, yes! The PU-8 came in two major flavors (EARLY and LATE). You can check which mainboard you have by looking for these marks:**
 
 ### 1. Mainboard labels
-- EARLY mainboards are labeled PU-8-**11**
+- EARLY mainboards are labeled PU-8-**11**/**12**
 - LATE mainboards are labeled PU-8-**21**/**22**/**23** or **41**
 
 ![diff1_pu8](https://github.com/x-station/xstation-releases/blob/main/install_pics/diffs/diffs_01.png)
