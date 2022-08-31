@@ -5,7 +5,7 @@
 * All SCPH-5000
 
 If you are not sure if you have a EARLY or LATE-PU-8, please check this side:
-https://github.com/x-station/xstation-releases/wiki/detailed-differences-between-EARLY-PU-8-and-LATE-PU-8-Mainbaords
+https://github.com/x-station/xstation-releases/wiki/detailed-differences-between-EARLY-PU-8-and-LATE-PU-8-mainboards
 
 ### You have to disassemble the Playstation 1 completely to get to the mainboard. PLEASE REMOVE ALL CABLES FROM THE POWER SUPPLY. MAKE SURE THAT THE POWER CORD IS DISCONNECTED!
 ## 1. Search for IC309 - IC309 is labeled CXD2510Q. You will find it in the upper left corner. See picture below
