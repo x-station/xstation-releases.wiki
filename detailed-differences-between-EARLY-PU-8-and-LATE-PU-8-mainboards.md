@@ -13,10 +13,10 @@
 ### 3. The Mechacon controller chip has different sizes, see picture below
 ![diff3_pu8](https://github.com/x-station/xstation-releases/blob/main/install_pics/diffs/diffs_03.png)
 
-**When you are sure that you have a EARLY PU-8 you can follow this guide.**
+## When you are sure that you have a EARLY PU-8 you can follow this guide.
 
 https://github.com/seewood/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-EARLY-PU-8-Playstation-1-motherboard
 
-**When you are sure that you have a LATE PU-8 you can follow this guide.**
+## When you are sure that you have a LATE PU-8 you can follow this guide.
 
 https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-LATE-PU-8-Playstation-1-motherboard
