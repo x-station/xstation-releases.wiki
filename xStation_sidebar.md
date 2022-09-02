@@ -1,6 +1,6 @@
 **[PU-18 installation](https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-PU-18-Playstation-1-motherboard)**
 
-**[EARLY PU-8 installation](https://github.com/xstation/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-EARLY-PU-8-Playstation-1-motherboard)**
+**[EARLY PU-8 installation](https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-EARLY-PU-8-Playstation-1-motherboard)**
 
 **[LATE PU-8 installation](https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-LATE-PU-8-Playstation-1-motherboard)**
 
