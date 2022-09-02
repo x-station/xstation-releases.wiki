@@ -1,5 +1,5 @@
 ## The LATE PU-8 mainboards can be found in:
-* Most SCPH-1001 and SCPH-1002
+* Most SCPH-100x
 * Most SCPH-3000
 * Most SCPH-3500
 
