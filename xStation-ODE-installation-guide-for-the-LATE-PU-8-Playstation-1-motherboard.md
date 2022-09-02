@@ -2,7 +2,6 @@
 * Most SCPH-1001 and SCPH-1002
 * Most SCPH-3000
 * Most SCPH-3500
-* All SCPH-5000
 
 If you are not sure if you have a EARLY or LATE-PU-8, please check this side:
 https://github.com/x-station/xstation-releases/wiki/detailed-differences-between-EARLY-PU-8-and-LATE-PU-8-mainboards
