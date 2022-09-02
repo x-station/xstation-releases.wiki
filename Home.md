@@ -3,7 +3,7 @@
 ![0](https://github.com/x-station/xstation-releases/blob/main/install_pics/main_logo.png)
 
 ## Installation guides
-### [PU-18](https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-PU-18-Playstation-1-motherboard) (All SCPH-500x & 555x / very rarely SCPH-7001-7003)
+### [PU-18](https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-PU-18-Playstation-1-motherboard) (All SCPH-5xxx / very rarely SCPH-7001-7003)
 
 ### [EARLY PU-8](https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-EARLY-PU-8-Playstation-1-motherboard) (Some SCPH-100x)
 
