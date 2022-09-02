@@ -1,4 +1,4 @@
-## The LATE PU-8 mainboards can be found in:
+## The EARLY PU-8 mainboards can be found in:
 * some SCPH-1001 and SCPH-1002
 
 If you are not sure if you have a EARLY or LATE-PU-8, please check this side:
