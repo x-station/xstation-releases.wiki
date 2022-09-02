@@ -15,7 +15,7 @@
 
 ## When you are sure that you have a EARLY PU-8 you can follow this guide.
 
-https://github.com/seewood/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-EARLY-PU-8-Playstation-1-motherboard
+https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-EARLY-PU-8-Playstation-1-motherboard
 
 ## When you are sure that you have a LATE PU-8 you can follow this guide.
 
