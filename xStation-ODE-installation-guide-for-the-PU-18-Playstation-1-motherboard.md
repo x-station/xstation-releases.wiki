@@ -1,7 +1,5 @@
 ## PU-18 Mainboards can be found in:
-* All SCPH-5001
-* All SCPH-5501 – 5503
-* All SCPH-5552
+* All SCPH-5xxx
 * (very rarely) SCPH-7001 – 7003
 
 ### You have to disassemble the Playstation 1 completely to get to the mainboard. PLEASE REMOVE ALL CABLES FROM THE POWER SUPPLY. MAKE SURE THAT THE POWER CORD IS DISCONNECTED!
