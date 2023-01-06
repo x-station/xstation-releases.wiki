@@ -7,7 +7,7 @@
 
 ![1](https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-18/pu18_01.png)
 
-## 2. From IC701 (CXD2545Q) you have to lift the following pins: 46, 47, 56, 74, 77,78 and 80. Please make sure that only the shown pins are lifted.
+## 2. From IC701 (CXD2545Q) you have to lift the following pins: 45, 46, 47, 56, 74, 77,78 and 80. Please make sure that only the shown pins are lifted.
 ![2](https://github.com/x-station/xstation-releases/blob/main/install_pics/PU-18/pu18_02.png)
 
 ## 3. Please be careful not to damage the mainboard when lifting pins. Use a needle or x-acto knife and a fine soldering tip to simply touch the pin and apply some heat, then gently lift it from underneath using the needle or blade. (In the picture I have turned the mainboard to get easier access to the pins
