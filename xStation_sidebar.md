@@ -4,7 +4,7 @@
 
 **[LATE PU-8 installation](https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-LATE-PU-8-Playstation-1-motherboard)**
 
-**[PU-7](https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-PU-7-Playstation-1-motherboard)**
+**[PU-7 installation](https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-PU-7-Playstation-1-motherboard)**
 
 **[detailed differences between EARLY PU-8 and LATE PU-8](https://github.com/x-station/xstation-releases/wiki/detailed-differences-between-EARLY-PU-8-and-LATE-PU-8-mainboards)**
 
