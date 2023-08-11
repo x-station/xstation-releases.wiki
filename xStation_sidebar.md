@@ -12,4 +12,4 @@
 
 **[using rubber feet to secure the xStation, optional sd card extender](https://github.com/x-station/xstation-releases/wiki/using-rubber-feet-to-secure-the-xStation,-optional-sd-card-extender)**
 
-**[get your xStation](https://github.com/x-station/xstation-releases/wiki/get-your-xStation)**
+**[retailers](https://github.com/x-station/xstation-releases/wiki/get-your-xStation)**
