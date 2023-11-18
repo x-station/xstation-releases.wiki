@@ -11,6 +11,9 @@
 
 ### [PU-7](https://github.com/x-station/xstation-releases/wiki/xStation-ODE-installation-guide-for-the-PU-7-Playstation-1-motherboard) (Japanese release consoles SCPH-1000 and SCPH-3000)
 
+# User Guides
+A really nice and detailed guide, written by Great Hierophant can be found on his blog page [here](http://nerdlypleasures.blogspot.com/2023/01/the-x-station-optical-drive-emulator.html)
+
 ## Tips
 ### [EARLY vs LATE PU-8 Mainboards](https://github.com/x-station/xstation-releases/wiki/detailed-differences-between-EARLY-PU-8-and-LATE-PU-8-mainboards)
 
